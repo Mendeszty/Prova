@@ -1,0 +1,36 @@
+.container {
+    width: 400px;
+    height: 300px;
+    position: relative;
+    background-color: rgb(245, 176, 28);
+}
+
+.caixa1 {
+    width: 60%;
+    height: 60%;
+    background-color: rgb(10, 114, 250);
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    z-index: 0;
+}
+
+.caixa2 {
+    width: 30%;
+    height: 30%;
+    background-color: rgb(204, 243, 32);
+    position: absolute;
+    top: 50%;
+    left: 20%;
+    z-index: 1;
+}
+
+.caixa3 {
+    width: 15%;
+    height: 15%;
+    background-color: rgb(245, 176, 28);
+    position: absolute;
+    top: 65%;
+    left: 35%;
+    z-index: 2;
+}
